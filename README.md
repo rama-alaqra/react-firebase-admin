@@ -1,4 +1,4 @@
-# Admin-Firebase-React
+# React Firebase Admin
 
 ## use:    
 email : test@example.com ,  password: password
